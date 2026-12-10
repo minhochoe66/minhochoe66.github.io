@@ -142,8 +142,8 @@
     <div class="container">
       <h2 class="section-heading reveal">Publications</h2>
 
-      <!-- To show a figure instead of the label tile, replace <div class="pub-thumb">…</div> with
-           <div class="pub-thumb"><img src="assets/img/papers/xxx.png" alt=""></div> -->
+      <!-- Card layout: 16:10 figure (assets/img/papers/, 960x600) + title, authors, venue, TL;DR, keywords, links.
+           A card without a figure can keep the text tile: <div class="pub-thumb">…</div> -->
 
       <!-- Under review: details hidden until the review is over -->
       <article class="pub-card pub-pending reveal">
@@ -151,15 +151,19 @@
         <div class="pub-copy">
           <h3 class="pub-title">Paper under review</h3>
           <p class="pub-venue">Submitted to a 2027 conference. Details will be shared after the review process.</p>
+          <!-- Topic keywords (optional):
+          <ul class="pub-tags" aria-label="Keywords"><li>Keyword</li><li>Keyword</li></ul> -->
         </div>
       </article>
 
       <article class="pub-card pub-featured reveal">
-        <div class="pub-thumb"><span class="pub-kind">Journal</span><span class="pub-year">2026</span><span class="pub-venue-short">PLOS One</span></div>
+        <figure class="pub-media"><img src="assets/img/papers/plos-llm-drt.jpg" alt="Prototype of the framework: rider app, operator web dashboard and real-time simulator running together" width="960" height="600" loading="lazy"></figure>
         <div class="pub-copy">
           <h3 class="pub-title">An LLM-Assisted Real-Time Simulation Framework for Demand-Responsive Transport Operations</h3>
           <p class="pub-authors">Jun-Woo Kim<sup>†</sup>, <span class="me">Min-Ho Choi</span><sup>†</sup>, Sun-Woo Lee, Kyung-Min Seo <span class="pub-note">† Equal contribution</span></p>
           <p class="pub-venue"><em>PLOS One</em>, 21(10): e0360420, 2026 <span class="badge-q1">Q1</span></p>
+          <p class="pub-tldr"><span class="tldr-label">TL;DR</span>LLM interfaces turn free-text ride requests and operator questions into dispatch inputs and analytics on a DEVS-based real-time DRT simulator; stress tests reveal localized waiting-time burdens that aggregate metrics miss.</p>
+          <ul class="pub-tags" aria-label="Keywords"><li>LLM</li><li>Demand-Responsive Transport</li><li>DEVS</li><li>Real-time Simulation</li></ul>
           <div class="pub-links">
             <a class="pill" href="https://doi.org/10.1371/journal.pone.0360420" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i>Paper</a>
             <a class="pill" href="https://github.com/jwkim0330/LLM-assisted-real-time-simulation-framework" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
@@ -168,43 +172,41 @@
       </article>
 
       <article class="pub-card reveal">
-        <div class="pub-thumb"><span class="pub-kind">Journal</span><span class="pub-year">2026</span><span class="pub-venue-short">JKSS</span></div>
+        <figure class="pub-media"><img src="assets/img/papers/jkss-persona-hils.png" alt="System architecture: service user app, system manager web and real-time HILS simulator handling real and AI persona-based virtual demand" width="960" height="600" loading="lazy"></figure>
         <div class="pub-copy">
           <h3 class="pub-title">A Simulation Framework for DRT Operations with AI Persona-Based Virtual Demand and Real-Time HILS Integration</h3>
           <p class="pub-authors"><span class="me">Min-Ho Choi</span>, Jun-Woo Kim, Seon-Woo Lee, Kyung-Min Seo</p>
           <p class="pub-venue"><em>Journal of the Korea Society for Simulation</em>, Vol. 35, No. 2, 2026</p>
+          <p class="pub-tldr"><span class="tldr-label">TL;DR</span>AI personas with demographics and Big Five traits generate realistic trip demand (r&nbsp;&gt;&nbsp;0.80 vs. national survey data) that runs alongside real riders in a DEVS-based HILS simulator; DRT cuts average travel time by 56–67% over existing shuttle and bus services.</p>
+          <ul class="pub-tags" aria-label="Keywords"><li>AI Persona</li><li>Virtual Demand Generation</li><li>HILS</li><li>DEVS</li></ul>
           <!-- Link buttons, add when available:
           <div class="pub-links">
             <a class="pill" href="#"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i>Paper</a>
             <a class="pill" href="#"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
           </div> -->
+          <p class="pub-earlier"><span class="earlier-label">Earlier version</span><em>A Demand-Responsive Transit Operations Framework Integrating AI Persona-Based Virtual Demand with Human-in-the-Loop Simulation</em>, Fall Conference of the Korea Society for Simulation, Seoul, December 2025 <span class="venue-emph">Oral</span> <span class="badge-award" title="Third Prize, Paper Presentation Competition, KSS Fall Conference 2025"><i class="fa-solid fa-trophy" aria-hidden="true"></i>Third Prize</span></p>
         </div>
       </article>
 
       <article class="pub-card reveal">
-        <div class="pub-thumb"><span class="pub-kind">Conference</span><span class="pub-year">2026</span><span class="pub-venue-short">KSS Spring</span></div>
+        <figure class="pub-media"><img src="assets/img/papers/kss-amr-path-planning.png" alt="Autonomous mobile robot model with 2D ray casting against obstacles" width="960" height="600" loading="lazy"></figure>
         <div class="pub-copy">
           <h3 class="pub-title">A DEVS-Based Simulation Framework for Evaluating Path Planning Algorithms in Autonomous Mobile Robots</h3>
           <p class="pub-authors"><span class="me">Min-Ho Choi</span>, Im-Seok Lee, Jin-Hyun Sung, Kyung-Min Seo</p>
           <p class="pub-venue"><em>Spring Joint Conference of the Korea Society for Simulation</em>, Seoul, June 2026 <span class="venue-emph">Oral</span></p>
+          <p class="pub-tldr"><span class="tldr-label">TL;DR</span>A DEVS-based AMR simulation framework that evaluates global–local path planner pairs from single-robot benchmarks to multi-robot shop-floor operations, showing that planner combinations, not single algorithms, drive performance, with RRT&#8288;–&#8288;DWA the most consistent.</p>
+          <ul class="pub-tags" aria-label="Keywords"><li>Autonomous Mobile Robot</li><li>Path Planning</li><li>DEVS</li><li>Multi-level Evaluation</li></ul>
         </div>
       </article>
 
       <article class="pub-card reveal">
-        <div class="pub-thumb"><span class="pub-kind">Conference</span><span class="pub-year">2026</span><span class="pub-venue-short">CDE Winter</span></div>
+        <figure class="pub-media"><img src="assets/img/papers/cde-omniverse-vc.jpg" alt="Omniverse digital twin of a press, manipulator and AGV production line generated from Machine Cycle Charts" width="960" height="600" loading="lazy"></figure>
         <div class="pub-copy">
           <h3 class="pub-title">Automated Generation of an Omniverse Digital Twin Based on Machine Cycle Charts for Virtual Commissioning</h3>
           <p class="pub-authors">Ji-Min Woo, Hoon Kim, Je-Guk Hong, <span class="me">Min-Ho Choi</span>, Dong-Wook Kim, Min-Seok Ko, Kyung-Min Seo</p>
           <p class="pub-venue"><em>Winter Conference of the Society for Computational Design and Engineering</em>, PyeongChang, February 2026 <span class="venue-emph">Oral</span></p>
-        </div>
-      </article>
-
-      <article class="pub-card reveal">
-        <div class="pub-thumb"><span class="pub-kind">Conference</span><span class="pub-year">2025</span><span class="pub-venue-short">KSS Fall</span></div>
-        <div class="pub-copy">
-          <h3 class="pub-title">A Demand-Responsive Transit Operations Framework Integrating AI Persona-Based Virtual Demand with Human-in-the-Loop Simulation</h3>
-          <p class="pub-authors"><span class="me">Min-Ho Choi</span>, Jun-Woo Kim, Seon-Woo Lee, Kyung-Min Seo</p>
-          <p class="pub-venue"><em>Fall Conference of the Korea Society for Simulation</em>, Seoul, December 2025 <span class="venue-emph">Oral</span></p>
+          <p class="pub-tldr"><span class="tldr-label">TL;DR</span>Automatically turns Machine Cycle Charts into an executable NVIDIA Omniverse digital twin for virtual commissioning, mapping up to 2,000 action parameters with 100% accuracy in under 2.5 s and catching design faults before installation.</p>
+          <ul class="pub-tags" aria-label="Keywords"><li>Digital Twin</li><li>Virtual Commissioning</li><li>NVIDIA Omniverse</li><li>Machine Cycle Chart</li></ul>
         </div>
       </article>
 
