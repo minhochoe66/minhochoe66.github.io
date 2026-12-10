@@ -554,33 +554,7 @@ section[id], article[id] { scroll-margin-top: calc(var(--nav-h) + 1rem); }
 
 /* ---------- Outside the Lab ---------- */
 
-.fun-list {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.8rem;
-  padding: 0;
-}
-.fun-list li {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  padding: 0.85rem 1rem;
-  border: 1px solid var(--rule);
-  border-radius: 12px;
-}
-.fun-icon {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 2.4rem;
-  height: 2.4rem;
-  border-radius: 50%;
-  background: var(--grad-soft);
-  color: var(--accent-ink);
-}
-.fun-list strong { display: block; color: #000000; font-size: 0.95rem; font-weight: 500; }
-.fun-list small { display: block; color: var(--muted); font-size: 0.84rem; }
+.outside-text { max-width: 46rem; font-size: 1.05rem; line-height: 1.75; }
 
 /* ---------- Education / Experience ---------- */
 
@@ -664,7 +638,6 @@ section[id], article[id] { scroll-margin-top: calc(var(--nav-h) + 1rem); }
   .intro-title { font-size: 2rem; }
   .bubble { right: calc(50% + 0.4rem); font-size: 0.85rem; padding: 0.45rem 0.7rem; }
   .interests { grid-template-columns: minmax(0, 1fr); }
-  .fun-list { grid-template-columns: minmax(0, 1fr); }
   .pub-card { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; }
   .pub-thumb {
     flex-direction: row;
