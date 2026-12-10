@@ -554,7 +554,34 @@ section[id], article[id] { scroll-margin-top: calc(var(--nav-h) + 1rem); }
 
 /* ---------- Outside the Lab ---------- */
 
-.outside-text { max-width: 46rem; font-size: 1.05rem; line-height: 1.75; }
+.toggles { max-width: 40rem; border-top: 1px solid var(--rule); }
+.toggle { border-bottom: 1px solid var(--rule); }
+.toggle summary {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 0.15rem;
+  cursor: pointer;
+  list-style: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+.toggle summary::-webkit-details-marker { display: none; }
+.toggle summary::before {
+  content: "";
+  flex: none;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-right: 2px solid var(--accent-ink);
+  border-bottom: 2px solid var(--accent-ink);
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+}
+.toggle[open] summary::before { transform: rotate(45deg) translate(-2px, -2px); }
+.toggle summary:hover { color: var(--accent-ink); }
+.toggle summary:focus-visible { outline: 2px solid var(--line); outline-offset: 2px; border-radius: 4px; }
+.toggle p { padding: 0 0 0.9rem 1.2rem; color: #444444; font-size: 0.95rem; line-height: 1.6; }
 
 /* ---------- Education / Experience ---------- */
 
